@@ -13,6 +13,8 @@ created_at: "2026-12-01"
 ## WORK completed
 -Desiginig the back side of head .
 -Created the oled screen opening.
+-got some problems while creating back cover of the robot.
+-learn new things in onshape about 3d modeling.
 
 ## Challenges 
 -New at 3d modeling so hard to understand the website .
@@ -24,7 +26,8 @@ created_at: "2026-12-01"
 ![MiniBot Body Design](images/session1.png)
 ## lapse recording 
 -Recording of session one about 1 hrs of recording . the work will continue in another session.
--It is the lapse of the session one in which i design the head part , screw bosses and try to make the back cover of the robot. it is about 1 hrs long.
+ It is the lapse of the session one in which i design the head part , screw bosses and try to make
+ the back cover of the robot. it is about 1 hrs long.
 [Watch my Session 01 recording](https://lapse.hackclub.com/timelapse/gZEz646YhMZ4)
 
 ## Next session 
@@ -32,3 +35,4 @@ created_at: "2026-12-01"
 -improvement in the front side of the robot
 -robot chest part.
 -if possible hands rough sketch .
+
