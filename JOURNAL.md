@@ -18,7 +18,7 @@ created_at: "2026-12-01"
 - making the detachable back cover. 
 ## Images 
 - The image of  the session one is :
-
+![MiniBot Body Design](images/Session1.png)
 ## lapse recording 
 -Recording of session one about 1 hrs of recording . the work will continue in another session.
 
